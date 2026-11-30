@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-29",
+  "collectedAt": "2026-11-30",
   "source": "https://www.apple.com/shop/refurbished/mac/mac-mini",
   "products": [
     {
@@ -861,7 +861,7 @@
       "refurbPrice": 849,
       "retailPrice": 799,
       "discount": 15,
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "firstSeen": "2026-02-12",
       "sightings": [
         {
@@ -1190,6 +1190,10 @@
         },
         {
           "date": "2026-11-29",
+          "price": 849
+        },
+        {
+          "date": "2026-11-30",
           "price": 849
         }
       ]
@@ -3113,7 +3117,7 @@
       "refurbPrice": 1359,
       "retailPrice": 1399,
       "discount": 15,
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "firstSeen": "2026-02-01",
       "sightings": [
         {
@@ -3374,6 +3378,10 @@
         },
         {
           "date": "2026-11-29",
+          "price": 1359
+        },
+        {
+          "date": "2026-11-30",
           "price": 1359
         }
       ]
@@ -6205,7 +6213,7 @@
       "refurbPrice": 2289,
       "retailPrice": 2199,
       "discount": 15,
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "firstSeen": "2026-02-10",
       "sightings": [
         {
@@ -6358,6 +6366,10 @@
         },
         {
           "date": "2026-11-29",
+          "price": 2289
+        },
+        {
+          "date": "2026-11-30",
           "price": 2289
         }
       ]
@@ -7125,7 +7137,7 @@
       "refurbPrice": 2719,
       "retailPrice": 2599,
       "discount": 15,
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "firstSeen": "2026-02-12",
       "sightings": [
         {
@@ -7242,6 +7254,10 @@
         },
         {
           "date": "2026-11-29",
+          "price": 2719
+        },
+        {
+          "date": "2026-11-30",
           "price": 2719
         }
       ]
@@ -8237,7 +8253,7 @@
       "refurbPrice": 4589,
       "retailPrice": 3799,
       "discount": 15,
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "firstSeen": "2026-02-02",
       "sightings": [
         {
@@ -8254,6 +8270,10 @@
         },
         {
           "date": "2026-11-29",
+          "price": 4589
+        },
+        {
+          "date": "2026-11-30",
           "price": 4589
         }
       ]
