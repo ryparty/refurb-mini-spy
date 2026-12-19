@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-18",
+  "collectedAt": "2026-12-19",
   "source": "https://www.apple.com/shop/refurbished/mac/mac-mini",
   "products": [
     {
@@ -19,26 +19,6 @@
         {
           "date": "2025-12-30",
           "price": 319
-        }
-      ]
-    },
-    {
-      "ref": "G16K0LL/A",
-      "chip": "M2",
-      "cpuCores": 8,
-      "gpuCores": 10,
-      "ram": "8GB",
-      "storage": "256GB",
-      "ethernet": "10GbE",
-      "refurbPrice": 379,
-      "retailPrice": null,
-      "discount": null,
-      "lastSeen": "2025-05-28",
-      "firstSeen": "2025-05-28",
-      "sightings": [
-        {
-          "date": "2025-05-28",
-          "price": 379
         }
       ]
     },
@@ -143,6 +123,30 @@
       ]
     },
     {
+      "ref": "G16K0LL/A",
+      "chip": "M2",
+      "cpuCores": 8,
+      "gpuCores": 10,
+      "ram": "8GB",
+      "storage": "256GB",
+      "ethernet": "10GbE",
+      "refurbPrice": 549,
+      "retailPrice": null,
+      "discount": null,
+      "lastSeen": "2026-12-19",
+      "firstSeen": "2025-05-28",
+      "sightings": [
+        {
+          "date": "2025-05-28",
+          "price": 379
+        },
+        {
+          "date": "2026-12-19",
+          "price": 549
+        }
+      ]
+    },
+    {
       "ref": "FXNF2LL/A",
       "chip": "Intel",
       "cpuCores": 0,
@@ -198,26 +202,6 @@
       "sightings": [
         {
           "date": "2025-07-03",
-          "price": 599
-        }
-      ]
-    },
-    {
-      "ref": "G16L5LL/A",
-      "chip": "M2",
-      "cpuCores": 8,
-      "gpuCores": 10,
-      "ram": "16GB",
-      "storage": "512GB",
-      "ethernet": "GbE",
-      "refurbPrice": 599,
-      "retailPrice": null,
-      "discount": null,
-      "lastSeen": "2025-12-19",
-      "firstSeen": "2025-12-19",
-      "sightings": [
-        {
-          "date": "2025-12-19",
           "price": 599
         }
       ]
@@ -863,6 +847,30 @@
       ]
     },
     {
+      "ref": "G16L5LL/A",
+      "chip": "M2",
+      "cpuCores": 8,
+      "gpuCores": 10,
+      "ram": "16GB",
+      "storage": "512GB",
+      "ethernet": "GbE",
+      "refurbPrice": 809,
+      "retailPrice": null,
+      "discount": null,
+      "lastSeen": "2026-12-19",
+      "firstSeen": "2025-12-19",
+      "sightings": [
+        {
+          "date": "2025-12-19",
+          "price": 599
+        },
+        {
+          "date": "2026-12-19",
+          "price": 809
+        }
+      ]
+    },
+    {
       "ref": "FU9E3LL/A",
       "chip": "M4",
       "cpuCores": 10,
@@ -1386,26 +1394,6 @@
       "sightings": [
         {
           "date": "2025-06-20",
-          "price": 879
-        }
-      ]
-    },
-    {
-      "ref": "G16LDLL/A",
-      "chip": "M2",
-      "cpuCores": 8,
-      "gpuCores": 10,
-      "ram": "24GB",
-      "storage": "1TB",
-      "ethernet": "GbE",
-      "refurbPrice": 879,
-      "retailPrice": null,
-      "discount": null,
-      "lastSeen": "2025-09-19",
-      "firstSeen": "2025-09-19",
-      "sightings": [
-        {
-          "date": "2025-09-19",
           "price": 879
         }
       ]
@@ -2727,6 +2715,30 @@
         {
           "date": "2025-07-14",
           "price": 1219
+        }
+      ]
+    },
+    {
+      "ref": "G16LDLL/A",
+      "chip": "M2",
+      "cpuCores": 8,
+      "gpuCores": 10,
+      "ram": "24GB",
+      "storage": "1TB",
+      "ethernet": "GbE",
+      "refurbPrice": 1229,
+      "retailPrice": null,
+      "discount": null,
+      "lastSeen": "2026-12-19",
+      "firstSeen": "2025-09-19",
+      "sightings": [
+        {
+          "date": "2025-09-19",
+          "price": 879
+        },
+        {
+          "date": "2026-12-19",
+          "price": 1229
         }
       ]
     },
